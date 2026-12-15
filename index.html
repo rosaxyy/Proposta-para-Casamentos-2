@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>João Victor | Fotografia — Casamentos</title>
+    <!-- Fontes Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <a href="#hero" class="logo">João Victor | Fotografia</a>
+            <button class="menu-toggle" id="mobile-menu" aria-label="Abrir menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <nav>
+                <ul class="nav-list">
+                    <li><a href="#sobre">Sobre Mim</a></li>
+                    <li><a href="#galeria">Portfólio</a></li>
+                    <li><a href="#pacotes">Pacotes</a></li>
+                    <li><a href="#contato" class="nav-cta">Orçamento</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero">
+        <div class="hero-content">
+            <span class="eyebrow">Fotografia Documental & Espontânea</span>
+            <h1>Eternizando cada detalhe do seu grande dia</h1>
+            <p>Registros sensíveis, modernos e verdadeiros para contar a história do seu casamento do jeito que ela realmente aconteceu.</p>
+            <div class="hero-actions">
+                <a href="#pacotes" class="btn btn-primary">Ver Pacotes</a>
+                <a href="#galeria" class="btn btn-outline">Explorar Portfólio</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre">
+        <div class="container">
+            <div class="sobre-grid">
+                <div class="sobre-foto">
+                    <img src="/imagens/Foto Eu.jpeg" alt="João Victor Fotógrafo">
+                    <div class="foto-moldura"></div>
+                </div>
+                
+                <div class="sobre-texto">
+                    <span class="eyebrow">Quem está por trás das lentes</span>
+                    <h2>Prazer, me chamo João Victor</h2>
+                    <p>Sou fotógrafo e apaixonado por registrar momentos que acontecem uma única vez. Acredito que um casamento é muito mais do que um evento: é o encontro de histórias, pessoas, sentimentos, abraços, lágrimas e sorrisos que merecem ser lembrados para sempre.</p>
+                    <p>Meu objetivo é registrar o seu grande dia de uma forma espontânea, moderna e documental, preservando cada detalhe e cada emoção da maneira mais verdadeira possível.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeria">
+        <div class="container">
+            <span class="eyebrow">Portfólio</span>
+            <h2>Histórias de Casamento</h2>
+            <p class="section-desc">Clique em qualquer fotografia abaixo ou navegue pelo carrossel para ampliar e ver os detalhes.</p>
+
+            <!-- Grade Destaque (Amplia ao clicar) -->
+            <div class="galeria-grid">
+                <div class="galeria-item">
+                    <img src="/imagens/casados12.jpg" class="zoomable">
+                    <div class="zoom-badge"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+                <div class="galeria-item">
+                    <img src="/imagens/casados7.jpg" class="zoomable">
+                    <div class="zoom-badge"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+                <div class="galeria-item">
+                    <img src="/imagens/casados 8.jpg" class="zoomable">
+                    <div class="zoom-badge"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+            </div>
+
+            <!-- Carrossel Interativo (Tamanho original + Amplia ao clicar) -->
+            <div class="carousel-wrapper-outer">
+                <h3 class="carousel-title">Mais momentos registrados</h3>
+                <div class="carousel-container">
+                    <button class="carousel-btn prev" aria-label="Foto anterior">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+                    
+                    <div class="carousel-track-wrapper">
+                        <div class="carousel-track">
+                            <div class="carousel-slide">
+                                <img src="/imagens/casados1.jpg" class="zoomable">
+                            </div>
+                            <div class="carousel-slide">
+                                <img src="/imagens/casados3.jpg" class="zoomable">
+                            </div>
+                            <div class="carousel-slide">
+                                <img src="/imagens/casados 4.jpg" class="zoomable">
+                            </div>
+                             <div class="carousel-slide">
+                                <img src="/imagens/casados5.jpg" class="zoomable">
+                            </div>
+                            <div class="carousel-slide">
+                                <img src="/imagens/casados7.jpg" class="zoomable">
+                            </div>
+                             <div class="carousel-slide">
+                                <img src="/imagens/casados6.jpg" class="zoomable">
+                            </div>
+                             <div class="carousel-slide">
+                                <img src="/imagens/casados9.jpg" class="zoomable">
+                            </div>
+                             <div class="carousel-slide">
+                                <img src="/imagens/casados10.jpg" class="zoomable">
+                            </div>
+                             <div class="carousel-slide">
+                                <img src="/imagens/casados11.jpg" class="zoomable">
+                            </div>
+                             <div class="carousel-slide">
+                                <img src="/imagens/casados13.jpg" class="zoomable">
+                            </div>
+                             <div class="carousel-slide">
+                                <img src="/imagens/casados14.jpg" class="zoomable">
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="carousel-btn next" aria-label="Próxima foto">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+                <!-- Indicadores (bolinhas) do carrossel -->
+                <div class="carousel-dots" id="carouselDots"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pacotes">
+        <div class="container">
+            <span class="eyebrow">Investimento</span>
+            <h2>Pacotes de Casamento</h2>
+            <p class="section-desc">Opções pensadas para registrar desde o ensaio pré-wedding até a cobertura completa do grande dia.</p>
+            
+            <div class="cards">
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Ensaio Pré-Wedding</h3>
+                        <p>Sessão fotográfica para aumentar a expectativa e refletir a história dos noivos.</p>
+                    </div>
+                    <ul>
+                        <li>Até 1h de sessão externa;</li>
+                        <li>Orientação leve e direção espontânea;</li>
+                        <li>Fotografias digitais editadas em alta resolução;</li>
+                        <li>Galeria online para Download;</li>
+                    </ul>
+                    <div class="card-footer">
+                        <span class="preco">R$300,00</span>
+                        <a href="#contato" class="btn-card">Reservar Data</a>
+                    </div>
+                </div>
+
+                <div class="card destaque">
+                    <span class="tag-destaque">Mais Escolhido</span>
+                    <div class="card-header">
+                        <h3>Casamento Civil</h3>
+                        <p>Cobertura completa da sua união no cartório e ensaio pós-cerimônia.</p>
+                    </div>
+                    <ul>
+                        <li>Até 1h de cobertura fotográfica</li>
+                        <li>Registro completo da cerimônia no cartório;</li>
+                        <li>Fotos espontâneas e posadas do casal;</li>
+                        <li>Fotos com familiares e convidados presentes;</li>
+                        <li>Edição profissional + galeria online para Download;</li>
+                    </ul>
+                    <div class="card-footer">
+                        <span class="preco">R$800,00</span>
+                        <a href="#contato" class="btn-card btn-card-destaque">Reservar Data</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Cerimônia & Making Of</h3>
+                        <p>Cobertura detalhada dos preparativos e da cerimônia religiosa ou ao ar livre.</p>
+                    </div>
+                    <ul>
+                        <li>Making of dos noivos antes da cerimônia;</li>
+                        <li>Cobertura completa da cerimônia;</li>
+                        <li>Retratos protocolares com pais e padrinhos;</li>
+                        <li>Fotografias editadas em alta resolução;</li>
+                        <li>Edição profissional + galeria online para Download;</li>
+                    </ul>
+                    <div class="card-footer">
+                        <span class="preco">R$1.200,00</span>   
+                        <a href="#contato" class="btn-card">Reservar Data</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="pagamento">
+                <div class="pagamento-icon">
+                    <i class="fa-regular fa-credit-card"></i>
+                </div>
+                <div>
+                    <h3>Condições de Pagamento</h3>
+                    <p>• <strong>10% de desconto</strong> para pagamentos à vista.</p>
+                    <p>• 20% de entrada na assinatura e quitação no mês do evento.</p>
+                    <p>• Parcelamento no cartão de crédito.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato">
+        <div class="container">
+            <span class="eyebrow">Vamos conversar?</span>
+            <h2>Agende uma reunião para o seu casamento</h2>
+            <p class="section-desc">Será um prazer conhecer a história de vocês e montar uma proposta personalizada para o grande dia.</p>
+            
+            <div class="redes-sociais">
+                <a href="https://wa.me/5534999858944" id="whatsappLink" target="_blank" rel="noopener" class="btn-rede zap">
+    <i class="fa-brands fa-whatsapp"></i> WhatsApp
+</a>
+
+                <a href="https://instagram.com/joaov.fotografia" target="_blank" rel="noopener" class="btn-rede insta">
+                    <i class="fa-brands fa-instagram"></i> Instagram
+                </a>
+            </div>
+
+            <div class="contato-info">
+                <p><i class="fa-solid fa-location-dot"></i> Patrocínio - MG e região</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 João Victor | Fotografia. Todos os direitos reservados.</p>
+    </footer>
+
+    <!-- Modal (Lightbox) para ampliar qualquer imagem clicada -->
+    <div id="imageModal" class="modal" role="dialog" aria-modal="true">
+        <button class="close-modal" aria-label="Fechar imagem">&times;</button>
+        <img class="modal-content" id="imgExpanded" alt="Imagem ampliada">
+        <p id="modalCaption" class="modal-caption"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
